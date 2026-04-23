@@ -24,12 +24,14 @@ class AkunController extends Controller
 {
     $request->validate([
         'name'  => 'required|string|max:255',
+        'jurusan' => 'required|string|max:255',
         'email' => 'required|email|unique:users,email,' . $user->id,
     ]);
 
     $data = [
         'name'  => $request->name,
         'email' => $request->email,
+        'jurusan' => $request->jurusan,
     ];
 
     if ($request->filled('password')) {

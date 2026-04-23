@@ -30,6 +30,7 @@
                         <th class="px-4 py-3 text-left">No</th>
                         <th class="px-4 py-3 text-left">Nama</th>
                         <th class="px-4 py-3 text-left hidden md:table-cell">Email</th>
+                        <th class="px-4 py-3 text-left hidden md:table-cell">Jurusan</th>
                         <th class="px-4 py-3 text-left">Role</th>
                         <th class="px-4 py-3 text-center">Aksi</th>
                     </tr>
@@ -52,6 +53,9 @@
                             {{ $user->email }}
                         </td>
 
+                        <td class="px-4 py-3 text-slate-600 hidden md:table-cell">
+                            {{ $user->jurusan ?? '-' }}
+                        </td>
                         <td class="px-4 py-3">
                             <span class="px-3 py-1 rounded-full text-xs font-semibold
                                 @if($user->role === 'admin')

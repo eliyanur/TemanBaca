@@ -62,7 +62,23 @@
                                focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary
                                transition">
                 </div>
+                <!-- JURUSAN -->
+                <div>
+                    <label class="flex items-center gap-2 text-sm font-medium text-slate-700 mb-2">
+                        <i class="fa-solid fa-graduation-cap text-primary"></i>
+                        Jurusan
+                    </label>
 
+                    <input
+                        type="text"
+                        name="jurusan"
+                        value="{{ old('jurusan', $user->jurusan) }}"
+                        required
+                        class="w-full rounded-xl border border-slate-200 bg-slate-50
+                            px-4 py-3 text-sm
+                            focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary
+                            transition">
+                </div>
                 <!-- PASSWORD -->
                 <div>
                     <label class="flex items-center gap-2 text-sm font-medium text-slate-700 mb-2">

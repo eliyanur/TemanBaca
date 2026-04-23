@@ -1,7 +1,7 @@
 <aside
     id="sidebar"
     class="fixed left-0 top-0 w-[300px] h-full
-           bg-gradient-to-b from-[#84B179] to-[#A2CB8B]
+           bg-gradient-to-b from-primary to-primaryDark
            shadow-2xl
            border-r border-white/20
            transition-transform duration-300
@@ -17,7 +17,7 @@
 
             <!-- LOGO -->
             <div class="flex items-center gap-3 px-6 py-6">
-                <div class="w-11 h-11 rounded-2xl bg-white text-[#84B179]
+                <div class="w-11 h-11 rounded-2xl bg-white text-primary
                             flex items-center justify-center font-bold text-lg shadow-md">
                     T
                 </div>
@@ -43,7 +43,7 @@
 
                 @php
                     $menuClass = "group flex items-center gap-4 px-4 py-3 rounded-xl transition-all duration-200 font-medium";
-                    $active = "bg-white text-[#84B179] shadow-md scale-[1.02]";
+                    $active = "bg-white text-primary shadow-md scale-[1.02]";
                     $nonActive = "text-white/90 hover:bg-white/20 hover:text-white hover:translate-x-1";
                 @endphp
 
@@ -63,7 +63,7 @@
 
                 <!-- Pengembalian -->
                 <a href="{{ route('user.riwayat') }}"
-                    class="{{ $menuClass }} {{ request()->routeIs('user.riwayat.*') ? $active : $nonActive }}">
+                    class="{{ $menuClass }} {{ request()->routeIs('user.riwayat*') ? $active : $nonActive }}">
                     <i class="fa-solid fa-layer-group group-hover:scale-110 transition"></i>
                     Riwayat Pinjam
                 </a>
